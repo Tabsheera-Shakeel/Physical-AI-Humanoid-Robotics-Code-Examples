@@ -8,7 +8,7 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   url: 'https://Tabsheera-Shakeel.github.io',
-  baseUrl: '/ai-book-hackathon/',
+  baseUrl: '/Physical-AI-Humanoid-Robotics-Textbook/',
 
   organizationName: 'Tabsheera-Shakeel',
   projectName: 'ai-book-hackathon',

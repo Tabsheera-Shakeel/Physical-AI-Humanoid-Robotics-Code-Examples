@@ -1,1 +1,15 @@
 # ROS 2 Concepts
+## **ROS 2 Concepts**
+
+**ROS 2** is the real-time, production-grade middleware that powers 80%+ of advanced robots worldwide.
+
+| Concept       | Purpose                                   | Real-World Example                   |
+|---------------|-------------------------------------------|--------------------------------------|
+| Node          | Independent process                       | Camera driver, planner, arm controller |
+| Topic         | Asynchronous streaming                    | `/camera/image_raw`, `/odom`         |
+| Service       | Request/response                          | `take_snapshot`, `reset_odometry`    |
+| Action        | Long-running goal with feedback           | `navigate_to_pose`, `pick_object`    |
+| Parameter     | Dynamic configuration                     | `max_velocity`, `robot_name`         |
+| DDS           | Underlying communication protocol         | Ensures reliability & real-time      |
+
+ROS 2 was rebuilt from scratch after ROS 1 to be safe for human-interactive robots.
