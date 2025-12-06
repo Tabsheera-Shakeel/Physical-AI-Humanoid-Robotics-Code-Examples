@@ -14,7 +14,7 @@ const sidebars: SidebarsConfig = {
       },
       items: [
         'module-1-ros2/ros2-concepts',
-        'module-1-ros2/setup-ros2',
+        'module-1-ros2/ros2-setup',
         'module-1-ros2/basic-ros2-programming',
         'module-1-ros2/urdf-xacro',
       ],

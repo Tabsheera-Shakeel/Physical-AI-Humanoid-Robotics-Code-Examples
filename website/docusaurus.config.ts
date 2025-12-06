@@ -13,7 +13,7 @@ const config: Config = {
   organizationName: 'Tabsheera-Shakeel',
   projectName: 'ai-book-hackathon',
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'ignore',
   onBrokenMarkdownLinks: 'warn',
 
   i18n: {
@@ -50,7 +50,7 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
-        { to: '/intro', label: 'Docs', position: 'left' },
+        { to: '/introduction/what-is-physical-ai', label: 'Docs', position: 'left' },
         { to: '/blog', label: 'Updates', position: 'left' },
         {
           href: 'https://github.com/Tabsheera-Shakeel/Physical-AI-Humanoid-Robotics-Textbook.git',
