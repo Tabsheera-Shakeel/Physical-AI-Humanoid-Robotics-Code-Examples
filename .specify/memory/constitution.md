@@ -1,55 +1,67 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: None -> 1.0.0
+Modified principles:
+  - PROJECT_NAME: AI/Spec-Driven Book
+  - PRINCIPLE_1_NAME: Spec-first
+  - PRINCIPLE_2_NAME: 100% Reproducible
+  - PRINCIPLE_3_NAME: Zero Manual Edits
+  - PRINCIPLE_4_NAME: Quality & Performance
+  - PRINCIPLE_5_NAME: Content Standards
+  - PRINCIPLE_6_NAME: Operational Constraints
+  - SECTION_2_NAME: Deployment & Validation
+Added sections: None
+Removed sections: SECTION_3_NAME, SECTION_3_CONTENT
+Templates requiring updates:
+  - .specify/templates/plan-template.md ⚠ pending
+  - .specify/templates/spec-template.md ⚠ pending
+  - .specify/templates/tasks-template.md ⚠ pending
+  - .specify/templates/commands/sp.phr.md ⚠ pending
+Follow-up TODOs:
+  - TODO(FILES_YAML): Needs to be updated with modified files.
+  - TODO(TESTS_YAML): Needs to be updated with tests run.
+  - TODO(LABELS): Needs to be updated with relevant labels.
+  - TODO(USER): Needs to be updated with the git user name.
+-->
+# AI/Spec-Driven Book Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-first
+Nothing gets written without an approved .spec.md
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 100% Reproducible
+A fresh clone, `npm ci`, and `npm run build` must produce the exact same book.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Zero Manual Edits
+There must be zero manual edits in `/website` or generated files.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Quality & Performance
+The book must be clean, modern, and fast. Lighthouse Performance must be ≥ 90, and Accessibility ≥ 95.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Content Standards
+- Content must be in MDX only (`/docs` folder).
+- Specs must be in the `/specs` folder.
+- Docusaurus 3 (Classic template) must be used.
+- The default Docusaurus theme with minimal custom CSS is required.
+- All code blocks must be highlighted and testable when possible.
+- Text is CC-BY-SA 4.0, and code snippets are MIT licensed.
 
-### [PRINCIPLE_6_NAME]
+### Operational Constraints
+- No new content or feature without prior approved spec.
+- Sidebar nesting must be ≤ 3 levels.
+- Build time must be < 2 minutes.
+- Mobile-responsive design is required (default theme is acceptable).
 
+## Deployment & Validation
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- Deployment must be via GitHub Actions to GitHub Pages.
+- The site must be live at https://<user>.github.io/<repo>/.
+- `npm run build` must succeed with zero errors.
+- A fresh clone, `npm install`, and `npm run start` must work perfectly.
+- There must be a minimum of 5 complete chapters.
+- Every file must trace back to its origin.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution supersedes all other practices. Amendments require documentation, approval, and a migration plan. All Pull Requests and code reviews must verify compliance with these principles. Complexity must be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-05 | **Last Amended**: 2025-12-05
