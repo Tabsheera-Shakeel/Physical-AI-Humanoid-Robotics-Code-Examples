@@ -1,0 +1,1 @@
+ros2 launch isaac_ros_centerpose isaac_ros_centerpose.launch.py mesh_file_path:=/path/to/your/shoe_model.obj

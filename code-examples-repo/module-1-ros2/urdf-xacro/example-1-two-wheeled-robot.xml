@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<robot name="my_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Constants -->
+  <xacro:property name="wheel_radius" value="0.1" />
+  <xacro:property name="wheel_length" value="0.05" />
+  <xacro:property name="chassis_size" value="0.5 0.3 0.1" />
+
+  <!-- Base Link (Chassis) -->
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="${chassis_size}" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="${chassis_size}" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Macro for a wheel -->
+  <xacro:macro name="wheel" params="prefix x_offset y_offset">
+    <link name="${prefix}_wheel_link">
+      <visual>
+        <geometry>
+          <cylinder radius="${wheel_radius}" length="${wheel_length}" />
+        </geometry>
+      </visual>
+      <collision>
+        <geometry>
+          <cylinder radius="${wheel_radius}" length="${wheel_length}" />
+        </geometry>
+      </collision>
+    </link>
+
+    <joint name="${prefix}_wheel_joint" type="continuous">
+      <parent link="base_link"/>
+      <child link="${prefix}_wheel_link"/>
+      <origin xyz="${x_offset} ${y_offset} 0" rpy="1.5707 0 0" />
+      <axis xyz="0 1 0"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- Instantiate the wheels -->
+  <xacro:wheel prefix="left" x_offset="0.1" y_offset="0.175" />
+  <xacro:wheel prefix="right" x_offset="0.1" y_offset="-0.175" />
+
+</robot>

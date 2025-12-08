@@ -1,0 +1,20 @@
+<gazebo reference="camera_link">
+  <sensor type="camera" name="my_camera">
+    <update_rate>30.0</update_rate>
+    <camera name="head">
+      <horizontal_fov>1.3962634</horizontal_fov>
+      <image>
+        <width>800</width>
+        <height>800</height>
+        <format>R8G8B8</format>
+      </image>
+    </camera>
+    <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+      <ros>
+        <namespace>/my_robot</namespace>
+        <image_topic>image_raw</image_topic>
+        <camera_info_topic>camera_info</camera_info_topic>
+      </ros>
+    </plugin>
+  </sensor>
+</gazebo>

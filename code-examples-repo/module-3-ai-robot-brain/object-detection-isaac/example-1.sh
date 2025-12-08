@@ -1,0 +1,1 @@
+ros2 launch isaac_ros_object_detection isaac_ros_detectnet.launch.py

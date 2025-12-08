@@ -1,0 +1,1 @@
+ros2 run gazebo_ros spawn_entity.py -entity my_robot -file /path/to/your/robot.urdf

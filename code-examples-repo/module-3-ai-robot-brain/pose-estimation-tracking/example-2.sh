@@ -1,0 +1,1 @@
+ros2 run rviz2 rviz2 -d $(ros2 pkg prefix isaac_ros_centerpose)/rviz/isaac_ros_centerpose.rviz

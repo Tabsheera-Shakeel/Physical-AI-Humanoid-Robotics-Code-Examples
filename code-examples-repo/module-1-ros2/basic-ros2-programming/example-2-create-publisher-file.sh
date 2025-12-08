@@ -1,0 +1,2 @@
+cd my_first_package/my_first_package
+touch publisher_node.py

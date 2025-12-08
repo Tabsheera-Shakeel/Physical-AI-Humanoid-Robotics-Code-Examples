@@ -1,0 +1,3 @@
+<gazebo reference="my_link">
+  <material>Gazebo/Red</material>
+</gazebo>

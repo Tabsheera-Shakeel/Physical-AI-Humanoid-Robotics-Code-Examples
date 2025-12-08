@@ -1,0 +1,4 @@
+<gazebo reference="my_link">
+  <mu1>0.8</mu1>
+  <mu2>0.8</mu2>
+</gazebo>

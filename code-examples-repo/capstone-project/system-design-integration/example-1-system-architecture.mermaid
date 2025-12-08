@@ -1,0 +1,34 @@
+graph TD
+    subgraph User Interface
+        A[Voice Input] --> B{NLU Pipeline};
+    end
+
+    subgraph VLA Model
+        B --> C[Task Planner];
+        C --> D[Action Generation];
+    end
+
+    subgraph ROS 2 System
+        D --> E[Navigation Node (Nav2)];
+        D --> F[Manipulation Node (MoveIt)];
+        G[Perception Node] --> C;
+        G --> E;
+        G --> F;
+        H[Robot Controller] <--> E;
+        H <--> F;
+    end
+
+    subgraph Simulation
+        I[Gazebo/Isaac Sim] <--> H;
+        I --> G;
+    end
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#f9f,stroke:#333,stroke-width:2px
+    style C fill:#ccf,stroke:#333,stroke-width:2px
+    style D fill:#ccf,stroke:#333,stroke-width:2px
+    style E fill:#9cf,stroke:#333,stroke-width:2px
+    style F fill:#9cf,stroke:#333,stroke-width:2px
+    style G fill:#9cf,stroke:#333,stroke-width:2px
+    style H fill:#9cf,stroke:#333,stroke-width:2px
+    style I fill:#fcf,stroke:#333,stroke-width:2px
