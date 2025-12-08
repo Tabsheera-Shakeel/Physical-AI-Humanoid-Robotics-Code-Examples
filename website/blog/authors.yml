@@ -23,3 +23,13 @@ slorber:
     linkedin: sebastienlorber
     github: slorber
     newsletter: https://thisweekinreact.com
+
+tabsheera:
+  name: Tabsheera Shakeel
+  title: Author of Physical AI and Humanoid Robotics
+  url: https://www.linkedin.com/in/tabsheera-shakeel-116555300/
+  image_url: https://github.com/Tabsheera-Shakeel.png
+  page: true
+  socials:
+    linkedin: tabsheera-shakeel-116555300
+    github: Tabsheera-Shakeel
